@@ -214,7 +214,7 @@ author_profile: true
 * Two-Echelon Location-Routing Problem with Buy-Online-Pickup-in-Store and Buy-Online-Return-in-Store Services
 * Metalworking Fluid Replenishment Planning under Uncertain Concentration Losses: A Two-Stage Stochastic Programming Approach
 * Cluster-Based Facility Layout Planning under Practical Placement Constraints: A Matheuristic Approach Using Benders Decomposition
-* 
+
 ## Patents
 * OHT 경로 제어 방법 및 장치 (2025), 출원: 10-2025-0164977
 <br> **신영철**, 오지웅, 최재경, 구본우
